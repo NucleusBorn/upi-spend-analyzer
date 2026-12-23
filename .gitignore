@@ -1,0 +1,22 @@
+# keep real financial data out of git
+*.pdf
+statement*.csv
+!sample_statement.csv
+statements/*
+!statements/.gitkeep
+__pycache__/
+.streamlit/secrets.toml
+# personal merchant labels (copy merchants.example.csv to start)
+merchants.csv
+budgets.json
+
+
+
+
+
+
+
+
+
+
+
